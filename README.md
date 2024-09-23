@@ -1,3 +1,5 @@
 Math race:-
-*Simple traffic dodging game where the incoming traffic car is replaces by simple mathematical equations 
-*if player inputs correct option then the car dodges the oponent equation
+•	developed a highway traffic avoiding game in java using swing.
+•	Obstacle are simple mathematical problems, if the player enters correct answer it dodges the obstacle and proceeds
+•	Java concepts like constructor, overloading, overriding, abstraction, inheritance were implemented.
+
